@@ -1,0 +1,408 @@
+{
+  "events_total_by_series": {
+    "nfl (2024 season games)": 285,
+    "nfl-2025": 285,
+    "nfl-2026": 274
+  },
+  "match_status": {
+    "ok": 793,
+    "none": 51
+  },
+  "matched_by_season_and_type": {
+    "2024.0|CON": 2,
+    "2024.0|DIV": 4,
+    "2024.0|REG": 272,
+    "2024.0|WC": 6,
+    "2025.0|CON": 2,
+    "2025.0|DIV": 4,
+    "2025.0|REG": 272,
+    "2025.0|SB": 1,
+    "2025.0|WC": 6,
+    "2026.0|REG": 224
+  },
+  "regular_season_matched_by_season": {
+    "2024.0": 272,
+    "2025.0": 272,
+    "2026.0": 224
+  },
+  "regular_season_weeks_covered": {
+    "2024.0": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "2025.0": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "2026.0": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "ml_resolution": {
+    "2024.0|win": 272,
+    "2025.0|split": 1,
+    "2025.0|win": 271,
+    "2026.0|open": 31,
+    "2026.0|split": 1,
+    "2026.0|win": 192
+  },
+  "ml_orientation_ok": {
+    "n": 768,
+    "frac_true": 1.0
+  },
+  "ml_label_matches_nflverse": {
+    "n": 737,
+    "frac_true": 1.0
+  },
+  "fees_enabled_by_season": {
+    "2024.0|False": 272,
+    "2025.0|False": 272,
+    "2026.0|True": 224
+  },
+  "fee_rate_by_season": {
+    "2024.0|nan": 272,
+    "2025.0|nan": 272,
+    "2026.0|0.0": 46,
+    "2026.0|0.03": 88,
+    "2026.0|0.05": 90
+  },
+  "tick_sizes": {
+    "0.001": 736,
+    "0.01": 32
+  },
+  "spread_games_with_book_line": 480,
+  "main_gap_distribution": {
+    "0.0": 333,
+    "0.5": 127,
+    "1.0": 16,
+    "2.0": 2,
+    "3.0": 1,
+    "6.0": 1
+  },
+  "main_exact_line_available_frac": 0.69375,
+  "median_spread_markets_per_game": 4.0,
+  "median_distinct_abs_lines_per_game": 16.5,
+  "vol_rule_agreement": {
+    "n": 480,
+    "frac_true": 0.7145833333333333
+  },
+  "vol_rule_line_gap_distribution": {
+    "0.0": 343,
+    "1.0": 80,
+    "2.0": 7,
+    "3.0": 15,
+    "4.0": 9,
+    "5.0": 3,
+    "6.0": 5,
+    "7.0": 7,
+    "8.0": 4,
+    "9.0": 1,
+    "10.0": 1,
+    "11.0": 3,
+    "12.0": 1,
+    "16.0": 1
+  },
+  "book_line_whole_number": {
+    "n": 480,
+    "frac_true": 0.26458333333333334
+  },
+  "games_with_any_whole_number_polymarket_lines": 0,
+  "main_label_matches_nflverse": {
+    "n": 449,
+    "frac_true": 1.0
+  },
+  "main_pushes": 0,
+  "div_game_share_regular_season": 0.33984375,
+  "spread_by_season": {
+    "2024": {
+      "regular_season_games": 272,
+      "games_with_spread_markets": 0,
+      "median_spread_markets": 0.0,
+      "median_distinct_abs_lines": null,
+      "exact_book_line_listed": 0,
+      "within_half_point": 0,
+      "exact_listed_when_book_line_is_half_point": [
+        0,
+        0
+      ],
+      "exact_listed_when_book_line_is_whole_number": [
+        0,
+        0
+      ],
+      "volume_rule_picks_same_market_as_book_rule": 0,
+      "main_label_agrees_with_actual_result": [
+        0,
+        0
+      ]
+    },
+    "2025": {
+      "regular_season_games": 272,
+      "games_with_spread_markets": 256,
+      "median_spread_markets": 4.0,
+      "median_distinct_abs_lines": 4.0,
+      "exact_book_line_listed": 182,
+      "within_half_point": 246,
+      "exact_listed_when_book_line_is_half_point": [
+        182,
+        192
+      ],
+      "exact_listed_when_book_line_is_whole_number": [
+        0,
+        64
+      ],
+      "volume_rule_picks_same_market_as_book_rule": 183,
+      "main_label_agrees_with_actual_result": [
+        256,
+        256
+      ]
+    },
+    "2026": {
+      "regular_season_games": 224,
+      "games_with_spread_markets": 224,
+      "median_spread_markets": 34.0,
+      "median_distinct_abs_lines": 17.0,
+      "exact_book_line_listed": 151,
+      "within_half_point": 214,
+      "exact_listed_when_book_line_is_half_point": [
+        151,
+        161
+      ],
+      "exact_listed_when_book_line_is_whole_number": [
+        0,
+        63
+      ],
+      "volume_rule_picks_same_market_as_book_rule": 160,
+      "main_label_agrees_with_actual_result": [
+        193,
+        193
+      ]
+    }
+  },
+  "fee_rate_by_week_2026": {
+    "1": [
+      0.05
+    ],
+    "2": [
+      0.0,
+      0.05
+    ],
+    "3": [
+      0.0
+    ],
+    "4": [
+      0.0,
+      0.03
+    ],
+    "5": [
+      0.03
+    ],
+    "6": [
+      0.03
+    ],
+    "7": [
+      0.03
+    ],
+    "8": [
+      0.03
+    ],
+    "9": [
+      0.03
+    ],
+    "10": [
+      0.03
+    ],
+    "11": [
+      0.03,
+      0.05
+    ],
+    "12": [
+      0.05
+    ],
+    "13": [
+      0.05
+    ],
+    "14": [
+      0.05
+    ],
+    "15": [
+      0.05
+    ]
+  },
+  "2026_games_with_markets_future_kickoff": 31,
+  "2026_games_with_markets_resolved": 193,
+  "sample_n_games_by_season": {
+    "2024": 40,
+    "2025": 40,
+    "2026": 40
+  },
+  "sample_errors": 0,
+  "sample_metrics": {
+    "main_spread_2025": {
+      "median_trades_ingame": 10.0,
+      "p10_trades_ingame": 3.0,
+      "p90_trades_ingame": 36.0,
+      "median_trades_pregame": 107.0,
+      "occupied_10s": 0.013105413105413105,
+      "occupied_60s": 0.061538461538461535,
+      "occupied_300s": 0.2168803418803419,
+      "hist_ingame_cover_frac": 0.997008547008547,
+      "hist_1min_frac_zero_chg": 0.604290759831997,
+      "hist_1min_median_abs_chg": 0.0,
+      "hist_5min_median_abs_chg": 0.0025000000000000022,
+      "volume_check_ratio_median": 1.0,
+      "hist_vs_last_trade_frac_within_1tick": 0.044037501200422546,
+      "midrange_trade_frac_on_cent_grid": 0.9050067145194842,
+      "trade_to_trade_median_abs_chg": 0.010000084150000033,
+      "trade_to_trade_frac_zero": 0.2636610152065291
+    },
+    "main_spread_2026": {
+      "median_trades_ingame": 121.0,
+      "p10_trades_ingame": 63.0,
+      "p90_trades_ingame": 301.8,
+      "median_trades_pregame": 267.0,
+      "occupied_10s": 0.08410256410256409,
+      "occupied_60s": 0.3224615384615385,
+      "occupied_300s": 0.7087179487179486,
+      "hist_ingame_cover_frac": 0.9766153846153847,
+      "hist_1min_frac_zero_chg": 0.29763092579113587,
+      "hist_1min_median_abs_chg": 0.010000000000000009,
+      "hist_5min_median_abs_chg": 0.04000000000000002,
+      "volume_check_ratio_median": 1.0000000000000002,
+      "hist_vs_last_trade_frac_within_1tick": 0.07905010361177833,
+      "midrange_trade_frac_on_cent_grid": 0.7410825387662529,
+      "trade_to_trade_median_abs_chg": 0.009999996700000041,
+      "trade_to_trade_frac_zero": 0.210203116408047
+    },
+    "moneyline_2024": {
+      "median_trades_ingame": 253.5,
+      "p10_trades_ingame": 110.2,
+      "p90_trades_ingame": 786.5000000000002,
+      "median_trades_pregame": 745.0,
+      "occupied_10s": 0.21393162393162393,
+      "occupied_60s": 0.6243589743589745,
+      "occupied_300s": 0.9378205128205129,
+      "hist_ingame_cover_frac": 1.0,
+      "hist_1min_frac_zero_chg": 0.33479381443298967,
+      "hist_1min_median_abs_chg": 0.007374999999999965,
+      "hist_5min_median_abs_chg": 0.03,
+      "volume_check_ratio_median": 1.0,
+      "hist_vs_last_trade_frac_within_1tick": 0.0932051282051282,
+      "midrange_trade_frac_on_cent_grid": 0.7503763731112034,
+      "trade_to_trade_median_abs_chg": 0.00999999999999996,
+      "trade_to_trade_frac_zero": 0.20505621017264528
+    },
+    "moneyline_2025": {
+      "median_trades_ingame": 1148.0,
+      "p10_trades_ingame": 541.4,
+      "p90_trades_ingame": 2469.0,
+      "median_trades_pregame": 1384.5,
+      "occupied_10s": 0.5134401709401709,
+      "occupied_60s": 0.9041025641025641,
+      "occupied_300s": 0.9967948717948719,
+      "hist_ingame_cover_frac": 1.0,
+      "hist_1min_frac_zero_chg": 0.30798969072164945,
+      "hist_1min_median_abs_chg": 0.010000000000000009,
+      "hist_5min_median_abs_chg": 0.030875000000000027,
+      "volume_check_ratio_median": 1.0000000000000002,
+      "hist_vs_last_trade_frac_within_1tick": 0.15384615384615385,
+      "midrange_trade_frac_on_cent_grid": 0.7694082759763468,
+      "trade_to_trade_median_abs_chg": 0.0075537247499999904,
+      "trade_to_trade_frac_zero": 0.2764569625831624
+    },
+    "moneyline_2026": {
+      "median_trades_ingame": 1225.0,
+      "p10_trades_ingame": 483.5,
+      "p90_trades_ingame": 2855.5000000000005,
+      "median_trades_pregame": 551.0,
+      "occupied_10s": 0.4862820512820513,
+      "occupied_60s": 0.8760256410256411,
+      "occupied_300s": 0.9814102564102564,
+      "hist_ingame_cover_frac": 0.9765384615384616,
+      "hist_1min_frac_zero_chg": 0.4369154479264898,
+      "hist_1min_median_abs_chg": 0.004374999999999988,
+      "hist_5min_median_abs_chg": 0.030000000000000013,
+      "volume_check_ratio_median": 1.0,
+      "hist_vs_last_trade_frac_within_1tick": 0.13135030872010525,
+      "midrange_trade_frac_on_cent_grid": 0.8112108046286979,
+      "trade_to_trade_median_abs_chg": 1.0397499998482385e-07,
+      "trade_to_trade_frac_zero": 0.2907271351139679
+    }
+  },
+  "sample_usable_frac_by_min_ingame_trades": {
+    "30": 1.0,
+    "60": 0.9833333333333333,
+    "100": 0.975,
+    "200": 0.875
+  },
+  "rate_probe": {
+    "gamma /events": {
+      "status_counts": {
+        "200": 40
+      },
+      "median_latency_s": 0.081,
+      "max_latency_s": 0.225
+    },
+    "clob /prices-history": {
+      "status_counts": {
+        "200": 40
+      },
+      "median_latency_s": 0.087,
+      "max_latency_s": 0.103
+    },
+    "data /v2/trades": {
+      "status_counts": {
+        "200": 40
+      },
+      "median_latency_s": 0.095,
+      "max_latency_s": 0.111
+    }
+  },
+  "sample_ml_description": "In the upcoming NFL game, scheduled for September 5 at 8:20 PM ET:\n\nIf the Kansas City Chiefs win, the market will resolve to \u201cChiefs\u201d.\n\nIf the Baltimore Ravens win, the market will resolve to \u201cRavens\u201d.\n\n If the game is not completed by September 12, 2024 (11:59 PM ET) or it ends in a tie, the market will resolve 50-50.",
+  "sample_whole_number_spread_description": "In the upcoming NFL game, scheduled for September 5, 8:00PM ET:\n\nThis market will resolve to \u201cChiefs\u201d if the Chiefs win the game by 4 or more points.\n\nOtherwise, this market will resolve to \u201cChargers\u201d. If the game ends in a tie, this market will resolve to \u201cChargers\u201d.\n\nIf the game is postponed, this market will remain open until the game has been completed. If the game is canceled entirely, with no make-up game, this market will resolve 50-50."
+}
