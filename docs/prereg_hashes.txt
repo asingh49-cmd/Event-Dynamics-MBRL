@@ -1,0 +1,4 @@
+2026-12-21  d7f39e3ae156823c984e8d084871e10987d3ae391a35195e032cc6749d9968bc  STAGE1_DESIGN.md  approved by asingh49 (user), design as written; freeze precedes any Study P run
+2026-12-22  6b478bc91e3d8de24abd3aa2611dd86062be1e36018769f397f1f2986075a2ff  VOLATILITY_MODEL_SCOPE.md  approved by asingh49 (user): scope as written; horizons 5 and 15 only; V3 not built without asking
+2026-12-22  8e874d3194315cb346d6d335f78d123e302391cecb08077f9ac6cf1287559cce  VOLATILITY_MODEL_SCOPE.md  V3 addendum (Section 11) approved by asingh49 (user), option 2; fingerprint of the whole doc incl. Sections 10-11
+2026-12-22  7351c10d3a91da0749d7f1acee632967eefc53ad6ec5a55b0bf27a67f3d04710  VOLATILITY_MODEL_SCOPE.md  holdout-check protocol (Section 12) written before the holdout was loaded; V2 confirmed final by asingh49 (user)
